@@ -3,7 +3,7 @@ with open("mixed_security.log") as fh:
     for cont in fh:
         line=cont.split()
         mal_ip=""
-        #first type
+        #first typee
         if line[-2]=="401" or line[-2]=="403":
             mal_ip=line[-8]
         #second type

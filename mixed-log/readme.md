@@ -1,7 +1,9 @@
 ```markdown
 # mixed log ip checker
 
-basic python script i wrote while getting into cybersecurity and scripting. it reads a log file with mixed lines (ssh failures, 401/403 web hits, firewall denies) and prints any ip that shows up 3 or more times.
+basic python script i wrote while getting into cybersecurity and scripting. 
+it reads a log file with mixed lines (ssh failures, 401/403 web hits, firewall denies) and prints any 
+ip that shows up 3 or more times.
 
 ## what it does
 - loops through a log file line by line

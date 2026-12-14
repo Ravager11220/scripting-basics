@@ -1,0 +1,10 @@
+2026-12-10T09:10:02Z web01 nginx: 198.51.100.24 - - "POST /wp-login.php HTTP/1.1" 401 312
+Dec 10 09:11:05 auth01 sshd[2041]: Failed password for root from 203.0.113.55 port 44102 ssh2
+2026-12-10T09:11:18Z web01 nginx: client=198.51.100.24 status=401 path=/admin/login.php method=POST
+Dec 10 09:12:00 auth01 sshd[2041]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.55 user=root
+Dec 10 09:12:14Z auth01 sshd[2049]: Failed password for invalid user deploy from 10.20.30.40 port 51900 ssh2
+2026-12-10T09:12:30Z web01 nginx: 198.51.100.24 - - "POST /wp-login.php HTTP/1.1" 401 312
+Dec 10 09:13:02Z firewall01: DENY TCP 203.0.113.55:50112 -> 10.0.0.5:22
+2026-12-10T09:13:45Z web01 nginx: 198.51.100.24 - - "POST /login HTTP/1.1" 403 188
+Dec 10 09:14:10Z auth01 sshd[2060]: Failed password for admin from 203.0.113.55 port 44199 ssh2
+Dec 10 09:15:01Z web01 nginx: 192.0.2.99 - - "GET /index.html HTTP/1.1" 200 1024
